@@ -1,0 +1,6 @@
+{
+  "name": "夜听配音室",
+  "description": "深夜电台情感配音工作室，支持段落情绪指导、真实 AI 语音合成、深夜背景音乐实时混音与广播级 WAV 母带导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
